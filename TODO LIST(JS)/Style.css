@@ -1,0 +1,66 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+     margin: 0;
+  font-family: Arial, sans-serif;
+  background: #29010e;
+  display: flex;
+  justify-content: center;           
+  align-items: flex-start;
+  padding: 60px 16px;
+}
+
+h1{
+    text-align: center;
+    color: white;
+}
+
+input{
+    padding: 10px;
+    border: 1px;
+    border-radius: 6px;
+    font-size: 16px;
+    box-sizing: border-box;  
+}
+
+#taskInput{
+    width: 20px;
+}
+
+#searchInput{
+    width: 100%;
+    margin: 12px;
+}
+
+#addBtn{
+    padding: 10px 16px;
+    background: #f5e6c8;
+    color: #5c0120;
+    border: none;
+    cursor: pointer;
+}
+
+#taskList span{
+    flex: 1;
+
+}
+
+#taskList{
+    padding: 0;
+    margin-top: 20px;
+}
+
+#taskList li button{
+    background: #ef4444;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 10px;
+    cursor: pointer;
+}
+
+
+
+
