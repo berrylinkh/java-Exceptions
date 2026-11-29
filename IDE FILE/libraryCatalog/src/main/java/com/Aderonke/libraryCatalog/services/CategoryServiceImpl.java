@@ -3,18 +3,10 @@ package com.Aderonke.libraryCatalog.services;
 
 import com.Aderonke.libraryCatalog.data.models.Category;
 import com.Aderonke.libraryCatalog.data.repositories.CategoryRepository;
-import com.Aderonke.libraryCatalog.dtos.requests.UpdateCategoryRequest;
 import com.Aderonke.libraryCatalog.dtos.responses.CreateCategoryResponse;
-import com.Aderonke.libraryCatalog.dtos.responses.FindCategoryResponse;
-import com.Aderonke.libraryCatalog.dtos.responses.UpdateCategoryResponse;
 import com.Aderonke.libraryCatalog.exceptions.CategoryException;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
-
-import java.util.ArrayList;
-import java.util.List;
-import java.util.Locale;
-import java.util.UUID;
 
 import static com.Aderonke.libraryCatalog.utils.Mapper.mapToCategory;
 

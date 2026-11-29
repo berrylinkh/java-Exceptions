@@ -1,6 +1,5 @@
 package com.Aderonke.libraryCatalog.services;
 
-
 import com.Aderonke.libraryCatalog.dtos.requests.CreateBookRequest;
 import com.Aderonke.libraryCatalog.dtos.responses.BookResponse;
 
@@ -16,7 +15,6 @@ public interface BookService {
     BookResponse getBookById(UUID id);
 
     List<BookResponse> getBooksByAuthorId(UUID id);
-
 
     List<BookResponse> getBooksByCategoryId(UUID id);
 

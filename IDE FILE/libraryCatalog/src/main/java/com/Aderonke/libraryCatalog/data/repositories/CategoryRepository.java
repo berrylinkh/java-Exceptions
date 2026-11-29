@@ -14,7 +14,9 @@ public interface CategoryRepository extends JpaRepository<Category, UUID> {
 
     boolean existsByCategoryName(String CategoryName);
 
-    Optional<Category> findBycategoryName(String categoryName);
+    Optional<Category> findByCategoryName(String categoryName);
 
     Optional<Category> findById(UUID id);
+
+//    List <Category> findByCategoryName(String categoryName);
 }

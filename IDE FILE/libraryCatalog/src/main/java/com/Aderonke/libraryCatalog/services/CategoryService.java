@@ -1,12 +1,6 @@
 package com.Aderonke.libraryCatalog.services;
 
-import com.Aderonke.libraryCatalog.dtos.requests.UpdateCategoryRequest;
 import com.Aderonke.libraryCatalog.dtos.responses.CreateCategoryResponse;
-import com.Aderonke.libraryCatalog.dtos.responses.FindCategoryResponse;
-import com.Aderonke.libraryCatalog.dtos.responses.UpdateCategoryResponse;
-
-import java.util.List;
-import java.util.UUID;
 
 public interface CategoryService {
 
