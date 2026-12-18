@@ -1,0 +1,31 @@
+package com.Aderonke.HospitalManagementSystem.Data.Models;
+
+import jakarta.persistence.*;
+import lombok.Getter;
+import lombok.Setter;
+
+import java.time.LocalDateTime;
+import java.util.UUID;
+
+@Entity
+@Setter
+@Getter
+public class MedicalRecord {
+
+    @Id
+    @GeneratedValue (strategy = GenerationType.IDENTITY)
+    private UUID recordId;
+
+    @Column(nullable = false)
+    private String details;
+
+    private LocalDateTime createdAt;
+
+    @ManyToOne
+    @JoinColumn(name = "patient_id")
+    private Patient patient;
+
+    @ManyToOne
+    @JoinColumn(name = "doctor_id")
+    private Doctor doctor;
+}

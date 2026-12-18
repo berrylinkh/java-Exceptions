@@ -1,0 +1,30 @@
+
+
+.login {
+    width: 350px;
+    margin: 100px auto;
+    padding: 25px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.login h2 {
+    text-align: center;
+}
+
+.button {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.button input {
+    padding: 10px;
+    margin-top: 5px;
+}
+
+.login button {
+    width: 100%;
+    padding: 10px;
+    cursor: pointer;
+}

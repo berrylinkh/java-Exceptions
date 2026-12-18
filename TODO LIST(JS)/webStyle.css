@@ -1,0 +1,26 @@
+*{
+    padding: auto;
+    margin:0;
+    box-sizing: border-box;
+}
+.product{
+    width: 250px;
+}
+
+.product img{
+    width: 200px;
+}
+.product img2{
+    width: 20px;
+}
+
+.product image{
+    width: inherit;
+    height: 2000px;
+}
+
+.mainContainer{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
