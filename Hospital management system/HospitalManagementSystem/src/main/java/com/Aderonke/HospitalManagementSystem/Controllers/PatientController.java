@@ -15,6 +15,7 @@ import java.util.UUID;
 
 
 @RestController
+@RequestMapping("/create-patient")
 public class PatientController {
 
     @Autowired

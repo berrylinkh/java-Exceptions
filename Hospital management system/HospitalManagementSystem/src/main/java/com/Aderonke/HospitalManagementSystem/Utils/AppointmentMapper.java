@@ -14,6 +14,7 @@ public class AppointmentMapper {
 
         appointment.setReason(request.getReason());
         appointment.setDateTime(request.getDateTime());
+        appointment.setAppointmentStatus("BOOKED");
 
         return appointment;
     }
@@ -29,7 +30,9 @@ public class AppointmentMapper {
         response.setDoctorName(appointment.getDoctor().getEmployeeFullName());
         response.setReason(appointment.getReason());
         response.setAppointmentDateTime(appointment.getDateTime().format(formatter));
+        response.setAppointmentStatus(appointment.getAppointmentStatus());
 
         return response;
     }
+
 }

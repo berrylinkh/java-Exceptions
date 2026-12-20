@@ -28,5 +28,6 @@ public class Appointment {
     private LocalDateTime dateTime;
     private String reason;
 
+    private String appointmentStatus;
 
 }

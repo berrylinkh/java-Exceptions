@@ -13,13 +13,18 @@ import java.util.UUID;
 public class VitalsSigns {
 
     @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @GeneratedValue(strategy = GenerationType.UUID)
     private UUID vitalId;
+
     @Column(nullable = false)
     private Double temperature;
 
     @Column(nullable = false)
     private String bloodPressure;
+
+    private Double weight;
+
+    private double heartRate;
 
     private LocalDateTime recordedAt;
 
@@ -30,4 +35,5 @@ public class VitalsSigns {
     @ManyToOne
     @JoinColumn(name = "nurse_id")
     private Nurse nurse;
+
 }

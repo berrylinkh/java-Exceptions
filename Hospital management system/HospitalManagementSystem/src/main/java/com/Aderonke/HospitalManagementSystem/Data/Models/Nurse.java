@@ -10,6 +10,5 @@ import lombok.Setter;
 @Setter
 @Getter
 public class Nurse extends Staff {
-    private String ward;
 
 }

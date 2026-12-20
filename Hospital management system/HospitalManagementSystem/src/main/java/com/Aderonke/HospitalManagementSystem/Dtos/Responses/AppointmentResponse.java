@@ -16,6 +16,7 @@ public class AppointmentResponse {
     private String doctorName ;
     private String reason;
     private String appointmentDateTime;
+    private String appointmentStatus;
 
 
 }
